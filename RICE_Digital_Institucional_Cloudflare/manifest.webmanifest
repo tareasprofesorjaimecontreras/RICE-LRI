@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "RICE Digital · Liceo República de Italia",
+  "short_name": "RICE Digital",
+  "description": "Buscador institucional del Reglamento Interno de Convivencia Escolar 2026 del Liceo República de Italia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#063746",
+  "theme_color": "#064b60",
+  "icons": [
+    {
+      "src": "assets/rice-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/rice-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/rice-app-icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/rice-app-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
